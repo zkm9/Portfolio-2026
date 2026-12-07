@@ -16,6 +16,17 @@ At T=5C, P1=3.73 bar
 
 At T=50C, P3=3.49 bar
 
+2. Calculating the enthalpy values:
+
+   State 1: Saturated vapor
+
+   #image of the table
+
+   At T=5C:
+   h1=hg=366.52 kJ/kg
+   s1=sg=1.5987 kJ/kgK
+   v1=vg=0.0482 m^3/kg
+
 2: A complete R-1234yf state table showing pressure, temperature or phase description, enthalpy, and a few entropy and specific volume values
 
 3. R-1234yf mass flow, compressor power, COP, condenser heat rejection, and compressor inlet volume flow calculations:
@@ -27,6 +38,8 @@ At T=50C, P3=3.49 bar
   qe=h1-h4= 366.52-269.85 = 96.67kJ/kg
 
   m=Qe/qe= 6.5/96.67 = 0.06724 kg
+
+  ii. Compressor power:
 
   
 
