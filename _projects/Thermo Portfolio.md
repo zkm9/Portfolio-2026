@@ -21,4 +21,14 @@ At T=50C, P3=3.49 bar
 3. R-1234yf mass flow, compressor power, COP, condenser heat rejection, and compressor inlet volume flow calculations:
 
   i. Mass flow:
+
+  Qe=6.5 kW (given), h1=366.52 kJ/kg, h4=269.85 kJ/kg
+
+  qe=h1-h4= 366.52-269.85 = 96.67kJ/kg
+
+  m=Qe/qe= 6.5/96.67 = 0.06724 kg
+
+  
+
+  
   
