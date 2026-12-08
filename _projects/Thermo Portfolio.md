@@ -79,7 +79,7 @@ State 2: Unknown State
 
 2: A complete R-1234yf state table showing pressure, temperature or phase description, enthalpy, and a few entropy and specific volume values:
 
-
+![chart]({{ "/assets/images/chart.jpg" | relative_url }}){: .inline-image-l}
 
 3. R-1234yf mass flow, compressor power, COP, condenser heat rejection, and compressor inlet volume flow calculations:
 
