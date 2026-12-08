@@ -93,7 +93,26 @@ State 2: Unknown State
 
   ii. Compressor power:
 
-  
+  Wc=m(h2-h1)=0.06724(395.943-366.52)= 1.978 kW
 
-  
+  iii. Coefficient of performance (COP): 
+
+  COPr=Qe/Wc=6.5/1.978= 3.286
+
+  iv. Condenser heat rejection:
+
+  Qc=Qe+W=6.5+1.978= 8.478 kW
+
+  v. Compressor inlet volume flow:
+
+  V1=mv1=(0.06724)(0.04282)= 0.003234m^3/s = 11.64 m^3/hr
+
+4. Comparison table containing R-1234yf and R-134a performance qualities:
+
+   ![chart]({{ "/assets/images/table1.jpg" | relative_url }})
+
+
+
+
+
   
