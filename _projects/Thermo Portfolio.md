@@ -109,7 +109,15 @@ State 2: Unknown State
 
 4. Comparison table containing R-1234yf and R-134a performance qualities:
 
-   ![chart]({{ "/assets/images/table1.jpg" | relative_url }})
+   ![chart]({{ "/assets/images/chart2.jpg" | relative_url }})
+
+   The % change was calculated with: (R-1234yf value - R-134a value)/(R-134a value)
+
+5. A brief discussion of the changes required to convert the system:
+
+Both the Evaporator pressure and the Condenser pressure decreased by a small amount. 
+To keep the same pressures, the temperatures at the evaporator and condenser would have to be a bit higher.
+The coefficient of performance is also smaller for R-1234yf so it would need more power input to get the same cooling capacity.
 
 
 
