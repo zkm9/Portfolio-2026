@@ -8,7 +8,7 @@ imagealt: me
 ---
 1. R-1234yf pressure and enthalpy calculations:
 
-![table im taking from:](/assets/images/profile-pic.jpg)
+![chart]({{ "/assets/images/table1.jpg" | relative_url }})
 
 From the table it can seen that:
 
@@ -19,7 +19,7 @@ At T=50C, P3=3.49 bar
 
 State 1: Saturated vapor
 
-   #image of the table
+![chart]({{ "/assets/images/table1.jpg" | relative_url }})
 
    At T=5C:
    
@@ -39,7 +39,7 @@ State 4: Saturated mixture
 
    h3=h4=259.85 kJ/kg
 
-   #table
+![chart]({{ "/assets/images/table1.jpg" | relative_url }})
 
    At T=5C and P1=P4=3.73 bar
 
@@ -55,7 +55,7 @@ State 2: Unknown State
 
    P3=P2= 13.02 bar
 
-   #tables
+![chart]({{ "/assets/images/table1.jpg" | relative_url }})
 
    At P2=13.02, T2=50C
 
