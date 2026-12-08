@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Automobile Air-Conditioning System
-description: R-134a Baseline and Conversion to R-1234yt
+description: Conversion from R-134a to R-1234yt
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/mainimage.jpg
 imagealt: from the work sheet
