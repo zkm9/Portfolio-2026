@@ -3,8 +3,8 @@ layout: project
 title: Automobile Air-Conditioning System
 description: R-134a Baseline and Conversion to R-1234yt
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/profile-pic.jpg
-imagealt: me
+image: /assets/images/mainimage.jpg
+imagealt: from the work sheet
 ---
 1. R-1234yf pressure and enthalpy calculations:
 
