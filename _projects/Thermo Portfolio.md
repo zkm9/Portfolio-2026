@@ -10,12 +10,11 @@ imagealt: from the work sheet
 
 ![chart]({{ "/assets/images/table1.jpg" | relative_url }})
 
-From the table it can seen that:
-
 At T=5C, P1=3.73 bar
 
 At T=50C, P3=3.49 bar
 
+-----
 
 State 1: Saturated vapor
 
@@ -29,11 +28,15 @@ State 1: Saturated vapor
    
    v1=vg=0.0482 m^3/kg
 
+-----
+
 State 3: Saturated Liquid
 
    At T=50C
    
    h3=hf=269.85 kJ/kg
+
+-----
 
 State 4: Saturated mixture
 
@@ -48,6 +51,8 @@ State 4: Saturated mixture
    hg=366.52 kJ/kg
    
    x4(quality)= (h4-hf)/(hg-hf)=(259.85-206.51)/(366.52-206.51)= 0.39585
+
+-----
 
 State 2: Unknown State
 
@@ -115,12 +120,7 @@ State 2: Unknown State
 
 5. A brief discussion of the changes required to convert the system:
 
-Both the Evaporator pressure and the Condenser pressure decreased by a small amount. 
-To keep the same pressures, the temperatures at the evaporator and condenser would have to be a bit higher.
+Both the Evaporator pressure and the Condenser pressure decreased by a small amount so to keep the same pressures the temperatures at the evaporator and condenser would have to be a bit higher.
 The coefficient of performance is also smaller for R-1234yf so it would need more power input to get the same cooling capacity.
-
-
-
-
-
-  
+To get this higher power input the mass flow rate could be raised or the differences in the state 2 and state 1 enthalpies could be changed. 
+A higher h2 and a higher power input could be achieved with a lower efficiency compressor.
