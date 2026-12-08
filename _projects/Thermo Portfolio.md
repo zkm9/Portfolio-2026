@@ -6,7 +6,7 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/profile-pic.jpg
 imagealt: me
 ---
-1. R-1234yf pressure calculations:
+1. R-1234yf pressure and enthalpy calculations:
 
 ![table im taking from:](/assets/images/profile-pic.jpg)
 
@@ -16,7 +16,6 @@ At T=5C, P1=3.73 bar
 
 At T=50C, P3=3.49 bar
 
-2. Calculating the enthalpy values:
 
 State 1: Saturated vapor
 
@@ -74,13 +73,17 @@ State 2: Unknown State
 
    To find h2, we need to use the fact that the compressor efficiency is 0.75:
 
-   
+   comp. eff. = (h2s-h1)/(h2-h1)=(388.587-366.52)/(h2-366.52)
 
+   h2=395.943 kJ/kg
 
-   
-   
+2: A complete R-1234yf state table showing pressure, temperature or phase description, enthalpy, and a few entropy and specific volume values:
 
-2: A complete R-1234yf state table showing pressure, temperature or phase description, enthalpy, and a few entropy and specific volume values
+R-1234yf	P (bar)	T (C)	h (KJ/kg)	s (KJ/kgK)	v (m^3/kg)	phase	x
+1	3.73	5	366.52	1.5987	0.0482	sat. vapor	
+2	13.02	50	395.94			sat. mixture	
+3	3.73	50	269.85	269.85		sat. liquid	
+4	13.02	5	269.85	269.85		sat. mix	0.39585
 
 3. R-1234yf mass flow, compressor power, COP, condenser heat rejection, and compressor inlet volume flow calculations:
 
