@@ -82,9 +82,17 @@ State 2: Unknown State
 
    h2=395.943 kJ/kg
 
+-----
+
+-----
+
 2: A complete R-1234yf state table showing pressure, temperature or phase description, enthalpy, and a few entropy and specific volume values:
 
 ![chart]({{ "/assets/images/chart.jpg" | relative_url }})
+
+-----
+
+-----
 
 3. R-1234yf mass flow, compressor power, COP, condenser heat rejection, and compressor inlet volume flow calculations:
 
@@ -96,27 +104,43 @@ State 2: Unknown State
 
   m=Qe/qe= 6.5/96.67 = 0.06724 kg
 
+  -----
+
   ii. Compressor power:
 
   Wc=m(h2-h1)=0.06724(395.943-366.52)= 1.978 kW
+
+  -----
 
   iii. Coefficient of performance (COP): 
 
   COPr=Qe/Wc=6.5/1.978= 3.286
 
+  -----
+
   iv. Condenser heat rejection:
 
   Qc=Qe+W=6.5+1.978= 8.478 kW
 
+  -----
+
   v. Compressor inlet volume flow:
 
   V1=mv1=(0.06724)(0.04282)= 0.003234m^3/s = 11.64 m^3/hr
+
+-----
+
+-----
 
 4. Comparison table containing R-1234yf and R-134a performance qualities:
 
    ![chart]({{ "/assets/images/chart2.jpg" | relative_url }})
 
    The % change was calculated with: (R-1234yf value - R-134a value)/(R-134a value)
+
+-----
+
+-----
 
 5. A brief discussion of the changes required to convert the system:
 
