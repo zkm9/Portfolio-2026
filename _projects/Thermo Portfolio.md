@@ -79,11 +79,7 @@ State 2: Unknown State
 
 2: A complete R-1234yf state table showing pressure, temperature or phase description, enthalpy, and a few entropy and specific volume values:
 
-R-1234yf	P (bar)	T (C)	h (KJ/kg)	s (KJ/kgK)	v (m^3/kg)	phase	x
-1	3.73	5	366.52	1.5987	0.0482	sat. vapor	
-2	13.02	50	395.94			sat. mixture	
-3	3.73	50	269.85	269.85		sat. liquid	
-4	13.02	5	269.85	269.85		sat. mix	0.39585
+
 
 3. R-1234yf mass flow, compressor power, COP, condenser heat rejection, and compressor inlet volume flow calculations:
 
