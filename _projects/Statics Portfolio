@@ -9,6 +9,8 @@ imagealt: from the work sheet
 
 ![pics]({{ "/assets/images/statics1.jpg" | relative_url }})
 
+![pics]({{ "/assets/images/statics1.jpg" | relative_url }})
+
 ![pics]({{ "/assets/images/statics2.jpg" | relative_url }})
 
 ![pics]({{ "/assets/images/statics3.jpg" | relative_url }})
