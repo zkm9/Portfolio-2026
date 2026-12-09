@@ -6,6 +6,9 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/staticspfp.jpg
 imagealt: from the work sheet
 ---
+
+![chart]({{ "/assets/images/table1.jpg" | relative_url }})
+
 ![pics]({{ "/assets/images/statics1.jpg" | relative_url }})
 
 ![pics]({{ "/assets/images/statics2.jpg" | relative_url }})
