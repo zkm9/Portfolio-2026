@@ -1,1 +1,8 @@
-
+---
+layout: project
+title: Statics Bridge Analysis
+description: Pedestrian bridge designed to hold 30kN and span 12m
+featured: true   # change to true to always show this project on your home page
+image: /assets/images/mainimage.jpg
+imagealt: from the work sheet
+---
