@@ -9,7 +9,6 @@ imagealt: from the work sheet
 
 ![pics](/Portfolio-2026/assets/images/staticspfp.jpg)
 
------
 
 ![pics]({{ "/assets/images/statics1.jpg" | relative_url }})
 
