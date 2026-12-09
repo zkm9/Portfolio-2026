@@ -7,7 +7,7 @@ image: /assets/images/staticspfp.jpg
 imagealt: from the work sheet
 ---
 
-![pics]({{ "/assets/images/statics1.jpg" | relative_url }})
+![pics](/Portfolio-2026/assets/images/staticspfp.jpg)
 
 -----
 
